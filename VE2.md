@@ -17,5 +17,5 @@ Allowing user access to configuration files.
 Leaving default install, unused or old files in web accessible locations.
 Revealing the application file structure (path to files in error messages or misuse of the robots.txt file).
 Giving hints about the application workflow and/or security checks as user friendly messages.
-See Authentication [AT 7](https://wiki.owasp.org/index.php/Cornucopia_-_Ecommerce_Website_-_AT_7) relating to different messages at the user login page to indicate that the username or the password are wrong.
+See Authentication AT 7 relating to different messages at the user login page to indicate that the username or the password are wrong.
 
