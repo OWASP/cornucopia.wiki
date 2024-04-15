@@ -1,4 +1,4 @@
-### Suit: [Data Validation and Encoding](https://wiki.owasp.org/index.php/Cornucopia_-_Ecommerce_Website_-_VE)
+### Suit: [Data Validation and Encoding](https://github.com/OWASP/cornucopia/wiki/Data-Validation-&-Encoding)
 
 ### Card/Value: 2
 
