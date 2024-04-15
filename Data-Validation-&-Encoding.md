@@ -1,3 +1,5 @@
+NB: This is WIP and not meant to be used for reference at this point!
+
 [![Cornucopia_-_Ecommerce_Website_VE_2](https://github.com/OWASP/cornucopia/assets/1244005/3015169e-b83d-4d52-ad69-a96baa9fbd23)](https://github.com/OWASP/cornucopia/wiki/VE2)
 ![Cornucopia_-_Ecommerce_Website_VE_3](https://github.com/OWASP/cornucopia/assets/1244005/910deec4-68d9-4cd6-89cd-2463dcdcd1f6)
 ![Cornucopia_-_Ecommerce_Website_VE_4](https://github.com/OWASP/cornucopia/assets/1244005/f362144a-02de-4391-ae5c-323a535c3188)
