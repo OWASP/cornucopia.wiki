@@ -19,3 +19,17 @@ Revealing the application file structure (path to files in error messages or mis
 Giving hints about the application workflow and/or security checks as user friendly messages.
 See Authentication AT 7 relating to different messages at the user login page to indicate that the username or the password are wrong.
 
+
+OWASP SCP | OWASP ASVS | OWASP AppSensor | CAPEC | SAFECode
+-- | -- | -- | -- | --
+69 | 1.6.4 | HT1 | 54 | 4
+107 | 2.10.4 | HT2 | 224 | 23
+108 | 4.3.2 | HT3 |   |  
+109 | 7.1.1  |   |   |  
+136 | 10.2.3  |   |   |  
+137 | 14.1.1  |   |   |  
+153 | 14.2.2 |   |   |  
+156 | 14.3.3 |   |   |  
+158 |   |   |   |  
+162 |   |   |   |  
+
