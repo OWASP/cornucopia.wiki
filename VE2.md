@@ -1,3 +1,5 @@
+NB: This is WIP and not meant to be used for reference at this point!
+
 ### Suit: [Data Validation and Encoding](https://github.com/OWASP/cornucopia/wiki/Data-Validation-&-Encoding)
 
 ### Card/Value: 2
