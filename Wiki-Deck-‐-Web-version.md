@@ -1,2 +1,0 @@
-This is the web version of the Cornucopia deck. It has been created in order create the dynamic version of the physical deck in order to ensure the security requirements printed on the Cornucopia deck is up to date.
- 
